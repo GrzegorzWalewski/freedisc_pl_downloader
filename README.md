@@ -86,3 +86,10 @@ Options:
   original names; every common player handles this fine.
 - **Scope** — by default only video files are downloaded; other files in the
   same directories are ignored (use `--all` to take everything).
+
+## License
+
+[MIT](LICENSE) — free to use, modify and redistribute for any purpose. If you
+fork or build on this, a link back to the
+[original repo](https://github.com/GrzegorzWalewski/freedisc_pl_downloader)
+is appreciated.
