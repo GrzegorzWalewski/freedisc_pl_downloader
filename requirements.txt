@@ -1,0 +1,10 @@
+requests>=2.28
+
+# Optional — automatic captcha OCR (self-contained, no extra engine needed).
+# Without any OCR package the script simply asks you to type the captcha
+# code manually.
+# ddddocr
+
+# Alternative OCR — also requires the Tesseract engine on the machine.
+# pytesseract>=0.3
+# Pillow>=9.0
